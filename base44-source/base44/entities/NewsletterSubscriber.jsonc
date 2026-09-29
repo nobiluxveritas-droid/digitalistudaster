@@ -1,0 +1,49 @@
+{
+  "name": "NewsletterSubscriber",
+  "type": "object",
+  "properties": {
+    "email": {
+      "type": "string",
+      "title": "E-mail c\u00edm"
+    },
+    "first_name": {
+      "type": "string",
+      "title": "Keresztn\u00e9v"
+    },
+    "source": {
+      "type": "string",
+      "title": "Forr\u00e1s",
+      "default": "footer"
+    },
+    "hubspot_synced": {
+      "type": "boolean",
+      "title": "HubSpot szinkroniz\u00e1lva",
+      "default": false
+    }
+  },
+  "required": [
+    "email"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

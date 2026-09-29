@@ -1,0 +1,134 @@
+{
+  "name": "Course",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "Tanfolyam neve"
+    },
+    "slug": {
+      "type": "string",
+      "title": "Slug (URL azonos\u00edt\u00f3)"
+    },
+    "category": {
+      "type": "string",
+      "title": "Kateg\u00f3ria"
+    },
+    "level": {
+      "type": "string",
+      "enum": [
+        "kezd\u0151",
+        "halad\u00f3",
+        "pro",
+        "projektprogram",
+        "c\u00e9ges"
+      ],
+      "title": "Szint",
+      "default": "kezd\u0151"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "course",
+        "webinar",
+        "challenge",
+        "workshop",
+        "consultation",
+        "online_course"
+      ],
+      "title": "T\u00edpus",
+      "default": "course"
+    },
+    "short_description": {
+      "type": "string",
+      "title": "R\u00f6vid le\u00edr\u00e1s"
+    },
+    "long_description": {
+      "type": "string",
+      "title": "Hossz\u00fa le\u00edr\u00e1s"
+    },
+    "price": {
+      "type": "number",
+      "title": "\u00c1r (Ft)"
+    },
+    "sale_price": {
+      "type": "number",
+      "title": "Akci\u00f3s \u00e1r (Ft)"
+    },
+    "duration": {
+      "type": "string",
+      "title": "Id\u0151tartam"
+    },
+    "target_audience": {
+      "type": "string",
+      "title": "C\u00e9lk\u00f6z\u00f6ns\u00e9g"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true,
+      "title": "Akt\u00edv"
+    },
+    "featured_image": {
+      "type": "string",
+      "title": "K\u00e9p URL"
+    },
+    "color": {
+      "type": "string",
+      "title": "Sz\u00edn (hex)"
+    },
+    "tags": {
+      "type": "string",
+      "title": "C\u00edmk\u00e9k (vessz\u0151vel)"
+    },
+    "show_on_home": {
+      "type": "boolean",
+      "default": false,
+      "title": "Megjelenjen a f\u0151oldalon"
+    },
+    "show_on_courses": {
+      "type": "boolean",
+      "default": true,
+      "title": "Megjelenjen a Tanfolyamok oldalon"
+    },
+    "show_on_events": {
+      "type": "boolean",
+      "default": true,
+      "title": "Megjelenjen az Esem\u00e9nyek oldalon"
+    }
+  },
+  "required": [
+    "title",
+    "slug",
+    "category",
+    "type"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {
+      "$or": [
+        {
+          "data.is_active": true
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

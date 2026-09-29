@@ -1,0 +1,106 @@
+{
+  "name": "Lead",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "N\u00e9v"
+    },
+    "email": {
+      "type": "string",
+      "title": "E-mail c\u00edm"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Telefonsz\u00e1m"
+    },
+    "company": {
+      "type": "string",
+      "title": "C\u00e9gn\u00e9v"
+    },
+    "website": {
+      "type": "string",
+      "title": "Weboldal"
+    },
+    "form_type": {
+      "type": "string",
+      "enum": [
+        "ai_audit",
+        "webshop",
+        "weboldal",
+        "consultation",
+        "company_inquiry",
+        "other"
+      ],
+      "title": "\u0170rlap t\u00edpusa"
+    },
+    "lead_data": {
+      "type": "string",
+      "title": "K\u00e9rd\u0151\u00edv adatai (JSON)"
+    },
+    "lead_score": {
+      "type": "string",
+      "title": "Lead min\u0151s\u00edt\u00e9s"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "new",
+        "pending_review",
+        "contacted",
+        "qualified",
+        "rejected"
+      ],
+      "title": "St\u00e1tusz",
+      "default": "new"
+    },
+    "marketing_consent": {
+      "type": "boolean",
+      "title": "Marketing hozz\u00e1j\u00e1rul\u00e1s",
+      "default": false
+    },
+    "gdpr_consent": {
+      "type": "boolean",
+      "title": "GDPR hozz\u00e1j\u00e1rul\u00e1s",
+      "default": false
+    },
+    "source_page": {
+      "type": "string",
+      "title": "Forr\u00e1s oldal"
+    },
+    "ip_address": {
+      "type": "string",
+      "title": "IP c\u00edm"
+    },
+    "user_agent": {
+      "type": "string",
+      "title": "User Agent"
+    }
+  },
+  "required": [
+    "email",
+    "form_type"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

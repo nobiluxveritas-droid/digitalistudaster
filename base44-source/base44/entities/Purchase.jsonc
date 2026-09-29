@@ -1,0 +1,175 @@
+{
+  "name": "Purchase",
+  "type": "object",
+  "properties": {
+    "customer_email": {
+      "type": "string",
+      "title": "V\u00e1s\u00e1rl\u00f3 e-mail"
+    },
+    "customer_name": {
+      "type": "string",
+      "title": "V\u00e1s\u00e1rl\u00f3 neve"
+    },
+    "customer_first_name": {
+      "type": "string",
+      "title": "Keresztn\u00e9v"
+    },
+    "customer_last_name": {
+      "type": "string",
+      "title": "Vezet\u00e9kn\u00e9v"
+    },
+    "customer_phone": {
+      "type": "string",
+      "title": "Telefonsz\u00e1m"
+    },
+    "course_id": {
+      "type": "string",
+      "title": "Tanfolyam ID"
+    },
+    "course_title": {
+      "type": "string",
+      "title": "Tanfolyam neve"
+    },
+    "occurrence_id": {
+      "type": "string",
+      "title": "Alkalom ID (CourseOccurrence)"
+    },
+    "occurrence_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Kiv\u00e1lasztott d\u00e1tum"
+    },
+    "occurrence_time": {
+      "type": "string",
+      "title": "Id\u0151pont"
+    },
+    "delivery_mode": {
+      "type": "string",
+      "title": "Forma"
+    },
+    "amount": {
+      "type": "number",
+      "title": "\u00d6sszeg (Ft)"
+    },
+    "currency": {
+      "type": "string",
+      "default": "HUF",
+      "title": "P\u00e9nznem"
+    },
+    "payment_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "paid",
+        "failed",
+        "refunded",
+        "free"
+      ],
+      "title": "Fizet\u00e9si st\u00e1tusz",
+      "default": "pending"
+    },
+    "purchase_type": {
+      "type": "string",
+      "enum": [
+        "course_purchase",
+        "webinar_registration",
+        "challenge_purchase",
+        "online_course_access"
+      ],
+      "title": "V\u00e1s\u00e1rl\u00e1s t\u00edpusa",
+      "default": "course_purchase"
+    },
+    "stripe_session_id": {
+      "type": "string",
+      "title": "Stripe session ID"
+    },
+    "coupon_code": {
+      "type": "string",
+      "title": "Kuponk\u00f3d"
+    },
+    "billing_name": {
+      "type": "string",
+      "title": "Sz\u00e1ml\u00e1z\u00e1si n\u00e9v"
+    },
+    "billing_country": {
+      "type": "string",
+      "title": "Sz\u00e1ml\u00e1z\u00e1si orsz\u00e1g"
+    },
+    "billing_zip": {
+      "type": "string",
+      "title": "Ir\u00e1ny\u00edt\u00f3sz\u00e1m"
+    },
+    "billing_city": {
+      "type": "string",
+      "title": "V\u00e1ros"
+    },
+    "billing_address": {
+      "type": "string",
+      "title": "C\u00edm"
+    },
+    "tax_number": {
+      "type": "string",
+      "title": "Ad\u00f3sz\u00e1m (c\u00e9ges v\u00e1s\u00e1rl\u00e1s)"
+    },
+    "is_company": {
+      "type": "boolean",
+      "default": false,
+      "title": "C\u00e9ges v\u00e1s\u00e1rl\u00e1s"
+    },
+    "consent_marketing": {
+      "type": "boolean",
+      "default": false,
+      "title": "Marketing hozz\u00e1j\u00e1rul\u00e1s"
+    },
+    "consent_sms": {
+      "type": "boolean",
+      "default": false,
+      "title": "SMS \u00e9rtes\u00edt\u00e9si hozz\u00e1j\u00e1rul\u00e1s"
+    },
+    "internal_note": {
+      "type": "string",
+      "title": "Bels\u0151 megjegyz\u00e9s"
+    },
+    "customer_note": {
+      "type": "string",
+      "title": "V\u00e1s\u00e1rl\u00f3i megjegyz\u00e9s"
+    }
+  },
+  "required": [
+    "customer_email",
+    "course_title",
+    "purchase_type"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {
+      "$or": [
+        {
+          "data.customer_email": "{{user.email}}"
+        },
+        {
+          "created_by_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

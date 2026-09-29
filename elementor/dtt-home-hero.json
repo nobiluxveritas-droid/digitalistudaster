@@ -1,0 +1,1260 @@
+{
+  "title": "DTT – Kezdőlap nyitó rész (migrációs prototípus)",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "d000002a",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "min_height": {
+          "unit": "vh",
+          "size": 90,
+          "sizes": []
+        },
+        "background_background": "gradient",
+        "background_color": "#0D0517",
+        "background_color_b": "#1E0D35",
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": 135,
+          "sizes": []
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_image": {
+          "url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1800",
+          "id": ""
+        },
+        "background_overlay_position": "center center",
+        "background_overlay_size": "cover",
+        "background_overlay_opacity": {
+          "unit": "px",
+          "size": 0.15,
+          "sizes": []
+        },
+        "flex_direction": "row",
+        "flex_direction_tablet": "column",
+        "flex_align_items": "center",
+        "flex_justify_content": "center",
+        "flex_gap": {
+          "column": "64",
+          "row": "40",
+          "unit": "px"
+        },
+        "padding": {
+          "unit": "px",
+          "top": "120",
+          "right": "40",
+          "bottom": "120",
+          "left": "40",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "96",
+          "right": "16",
+          "bottom": "80",
+          "left": "16",
+          "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "4",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "#F97316"
+      },
+      "elements": [
+        {
+          "id": "d0000017",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "width": {
+              "unit": "%",
+              "size": 50,
+              "sizes": []
+            },
+            "width_tablet": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "flex_direction": "column",
+            "flex_gap": {
+              "column": "12",
+              "row": "12",
+              "unit": "px"
+            }
+          },
+          "elements": [
+            {
+              "id": "d0000001",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Digitális",
+                "header_size": "h1",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 76,
+                  "sizes": []
+                },
+                "typography_font_weight": "900",
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "d0000002",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "tudás, ami",
+                "header_size": "div",
+                "title_color": "#FFFFFFA6",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 29,
+                  "sizes": []
+                },
+                "typography_font_weight": "300",
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "d0000003",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "végre érthető.",
+                "header_size": "div",
+                "title_color": "#FB923C",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 76,
+                  "sizes": []
+                },
+                "typography_font_weight": "900",
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 48,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "d0000004",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Weboldalt és webshopot készítünk, Google-, Canva- és AI-képzéseket tartunk - érthetően, türelmesen, kezdőknek és vállalkozóknak.</p>",
+                "text_color": "#BDB4C9",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "d0000008",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "row",
+                "flex_wrap": "wrap",
+                "gap": "default",
+                "flex_gap": {
+                  "column": "24",
+                  "row": "12",
+                  "unit": "px"
+                }
+              },
+              "elements": [
+                {
+                  "id": "d0000005",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Fejlesztünk.",
+                    "header_size": "span",
+                    "title_color": "#F97316",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Inter",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "d0000006",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Tanítunk.",
+                    "header_size": "span",
+                    "title_color": "#F97316",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Inter",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "d0000007",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Támogatunk.",
+                    "header_size": "span",
+                    "title_color": "#F97316",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Inter",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "d000000c",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "row",
+                "flex_wrap": "wrap",
+                "flex_gap": {
+                  "column": "12",
+                  "row": "12",
+                  "unit": "px"
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "0",
+                  "bottom": "32",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "d0000009",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "isInner": false,
+                  "settings": {
+                    "text": "Tanfolyamokat megnézem",
+                    "link": {
+                      "url": "/tanfolyamok",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Inter",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": false
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "28",
+                      "bottom": "16",
+                      "left": "28",
+                      "isLinked": false
+                    },
+                    "background_color": "#F97316"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "d000000a",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "isInner": false,
+                  "settings": {
+                    "text": "Konzultációt kérek",
+                    "link": {
+                      "url": "/konzultacio",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Inter",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": false
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "28",
+                      "bottom": "16",
+                      "left": "28",
+                      "isLinked": false
+                    },
+                    "background_color": "#7C3AED"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "d000000b",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "isInner": false,
+                  "settings": {
+                    "text": "AI automatizáció érdekel",
+                    "link": {
+                      "url": "/ai-automatizacio-cegeknek",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Inter",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": false
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "28",
+                      "bottom": "16",
+                      "left": "28",
+                      "isLinked": false
+                    },
+                    "background_color": "#FFFFFF00",
+                    "border_border": "solid",
+                    "border_color": "#FFFFFF80",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "2",
+                      "right": "2",
+                      "bottom": "2",
+                      "left": "2",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "d0000016",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "row",
+                "flex_justify_content": "space-between",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "border_color": "#FFFFFF1F",
+                "padding": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "d000000f",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 33,
+                      "sizes": []
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "d000000d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "9+",
+                        "header_size": "div",
+                        "title_color": "#F97316",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 36,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "900"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d000000e",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>tanfolyam</p>",
+                        "text_color": "#FFFFFF73",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 12,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "d0000012",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 33,
+                      "sizes": []
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "d0000010",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "100%",
+                        "header_size": "div",
+                        "title_color": "#F97316",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 36,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "900"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d0000011",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>gyakorlati tudás</p>",
+                        "text_color": "#FFFFFF73",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 12,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "d0000015",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 33,
+                      "sizes": []
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "d0000013",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "1:1",
+                        "header_size": "div",
+                        "title_color": "#F97316",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 36,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "900"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d0000014",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>konzultáció</p>",
+                        "text_color": "#FFFFFF73",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 12,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d0000029",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "width": {
+              "unit": "%",
+              "size": 50,
+              "sizes": []
+            },
+            "width_tablet": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "hide_mobile": "hidden",
+            "hide_tablet": "hidden",
+            "flex_direction": "row",
+            "flex_gap": {
+              "column": "16",
+              "row": "16",
+              "unit": "px"
+            }
+          },
+          "elements": [
+            {
+              "id": "d000001e",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 50,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "d000001a",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "css_classes": "dtt-hero-card",
+                    "min_height": {
+                      "unit": "px",
+                      "size": 340,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_image": {
+                      "url": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=900",
+                      "id": ""
+                    },
+                    "background_position": "center center",
+                    "background_size": "cover",
+                    "background_overlay_background": "gradient",
+                    "background_overlay_color": "#7C3AED",
+                    "background_overlay_color_b": "#00000000",
+                    "background_overlay_gradient_angle": {
+                      "unit": "deg",
+                      "size": 0,
+                      "sizes": []
+                    },
+                    "background_overlay_opacity": {
+                      "unit": "px",
+                      "size": 0.75,
+                      "sizes": []
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "overflow": "hidden",
+                    "flex_direction": "column",
+                    "flex_justify_content": "flex-end",
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "16",
+                      "left": "16",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "d0000018",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "TANFOLYAM",
+                        "header_size": "span",
+                        "title_color": "#FFFFFFB3",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 10,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d0000019",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "AI Alapozás",
+                        "header_size": "h3",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "900",
+                        "link": {
+                          "url": "/ai-alapozas"
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "d000001d",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "css_classes": "dtt-hero-card",
+                    "min_height": {
+                      "unit": "px",
+                      "size": 158,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_image": {
+                      "url": "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=900",
+                      "id": ""
+                    },
+                    "background_position": "center center",
+                    "background_size": "cover",
+                    "background_overlay_background": "gradient",
+                    "background_overlay_color": "#059669",
+                    "background_overlay_color_b": "#00000000",
+                    "background_overlay_gradient_angle": {
+                      "unit": "deg",
+                      "size": 0,
+                      "sizes": []
+                    },
+                    "background_overlay_opacity": {
+                      "unit": "px",
+                      "size": 0.75,
+                      "sizes": []
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "overflow": "hidden",
+                    "flex_direction": "column",
+                    "flex_justify_content": "flex-end",
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "16",
+                      "left": "16",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "d000001b",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "SZOLGÁLTATÁS",
+                        "header_size": "span",
+                        "title_color": "#FFFFFFB3",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 10,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d000001c",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Weboldal készítés",
+                        "header_size": "h3",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "900",
+                        "link": {
+                          "url": "/weboldal-keszites"
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "d0000028",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 50,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "d0000021",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "css_classes": "dtt-hero-card",
+                    "min_height": {
+                      "unit": "px",
+                      "size": 158,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_image": {
+                      "url": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=900",
+                      "id": ""
+                    },
+                    "background_position": "center center",
+                    "background_size": "cover",
+                    "background_overlay_background": "gradient",
+                    "background_overlay_color": "#1A73E8",
+                    "background_overlay_color_b": "#00000000",
+                    "background_overlay_gradient_angle": {
+                      "unit": "deg",
+                      "size": 0,
+                      "sizes": []
+                    },
+                    "background_overlay_opacity": {
+                      "unit": "px",
+                      "size": 0.75,
+                      "sizes": []
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "overflow": "hidden",
+                    "flex_direction": "column",
+                    "flex_justify_content": "flex-end",
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "16",
+                      "left": "16",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "d000001f",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "TANFOLYAM",
+                        "header_size": "span",
+                        "title_color": "#FFFFFFB3",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 10,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d0000020",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Google Alapok",
+                        "header_size": "h3",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "900",
+                        "link": {
+                          "url": "/google-alapok"
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "d0000024",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "css_classes": "dtt-hero-card",
+                    "min_height": {
+                      "unit": "px",
+                      "size": 158,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_image": {
+                      "url": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=900",
+                      "id": ""
+                    },
+                    "background_position": "center center",
+                    "background_size": "cover",
+                    "background_overlay_background": "gradient",
+                    "background_overlay_color": "#F97316",
+                    "background_overlay_color_b": "#00000000",
+                    "background_overlay_gradient_angle": {
+                      "unit": "deg",
+                      "size": 0,
+                      "sizes": []
+                    },
+                    "background_overlay_opacity": {
+                      "unit": "px",
+                      "size": 0.75,
+                      "sizes": []
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "overflow": "hidden",
+                    "flex_direction": "column",
+                    "flex_justify_content": "flex-end",
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "16",
+                      "left": "16",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "d0000022",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "CÉGEKNEK",
+                        "header_size": "span",
+                        "title_color": "#FFFFFFB3",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 10,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d0000023",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "AI Automatizáció",
+                        "header_size": "h3",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "900",
+                        "link": {
+                          "url": "/ai-automatizacio-cegeknek"
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "d0000027",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "css_classes": "dtt-hero-card",
+                    "min_height": {
+                      "unit": "px",
+                      "size": 158,
+                      "sizes": []
+                    },
+                    "background_background": "classic",
+                    "background_image": {
+                      "url": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900",
+                      "id": ""
+                    },
+                    "background_position": "center center",
+                    "background_size": "cover",
+                    "background_overlay_background": "gradient",
+                    "background_overlay_color": "#DC2626",
+                    "background_overlay_color_b": "#00000000",
+                    "background_overlay_gradient_angle": {
+                      "unit": "deg",
+                      "size": 0,
+                      "sizes": []
+                    },
+                    "background_overlay_opacity": {
+                      "unit": "px",
+                      "size": 0.75,
+                      "sizes": []
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "overflow": "hidden",
+                    "flex_direction": "column",
+                    "flex_justify_content": "flex-end",
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "16",
+                      "left": "16",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "d0000025",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "SZOLGÁLTATÁS",
+                        "header_size": "span",
+                        "title_color": "#FFFFFFB3",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 10,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d0000026",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Webshop készítés",
+                        "header_size": "h3",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "900",
+                        "link": {
+                          "url": "/webshop-keszites"
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d000002f",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "flex_direction": "row",
+        "flex_wrap": "wrap",
+        "flex_justify_content": "space-around",
+        "padding": {
+          "unit": "px",
+          "top": "16",
+          "right": "16",
+          "bottom": "16",
+          "left": "16",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "d000002b",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "✓ Kezdőknek is érthető",
+            "header_size": "span",
+            "title_color": "#51495D",
+            "typography_typography": "custom",
+            "typography_font_family": "Inter",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 14,
+              "sizes": []
+            },
+            "typography_font_weight": "500"
+          },
+          "elements": []
+        },
+        {
+          "id": "d000002c",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "✓ Gyakorlatorientált",
+            "header_size": "span",
+            "title_color": "#51495D",
+            "typography_typography": "custom",
+            "typography_font_family": "Inter",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 14,
+              "sizes": []
+            },
+            "typography_font_weight": "500"
+          },
+          "elements": []
+        },
+        {
+          "id": "d000002d",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "✓ Fejlesztés + Oktatás + Támogatás",
+            "header_size": "span",
+            "title_color": "#51495D",
+            "typography_typography": "custom",
+            "typography_font_family": "Inter",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 14,
+              "sizes": []
+            },
+            "typography_font_weight": "500"
+          },
+          "elements": []
+        },
+        {
+          "id": "d000002e",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "✓ Türelmes, emberi segítség",
+            "header_size": "span",
+            "title_color": "#51495D",
+            "typography_typography": "custom",
+            "typography_font_family": "Inter",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 14,
+              "sizes": []
+            },
+            "typography_font_weight": "500"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

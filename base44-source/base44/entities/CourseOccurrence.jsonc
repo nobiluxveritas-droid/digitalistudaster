@@ -1,0 +1,138 @@
+{
+  "name": "CourseOccurrence",
+  "type": "object",
+  "properties": {
+    "course_id": {
+      "type": "string",
+      "title": "Tanfolyam ID"
+    },
+    "course_title": {
+      "type": "string",
+      "title": "Tanfolyam neve (cache)"
+    },
+    "course_slug": {
+      "type": "string",
+      "title": "Tanfolyam slug (cache)"
+    },
+    "category": {
+      "type": "string",
+      "title": "Kateg\u00f3ria (cache a sz\u00ednez\u00e9shez)"
+    },
+    "title_override": {
+      "type": "string",
+      "title": "C\u00edm fel\u00fcl\u00edr\u00e1sa (opcion\u00e1lis)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "title": "D\u00e1tum"
+    },
+    "start_time": {
+      "type": "string",
+      "title": "Kezd\u00e9si id\u0151"
+    },
+    "end_time": {
+      "type": "string",
+      "title": "Befejez\u00e9si id\u0151"
+    },
+    "location": {
+      "type": "string",
+      "title": "Helysz\u00edn / online link"
+    },
+    "delivery_mode": {
+      "type": "string",
+      "enum": [
+        "online",
+        "personal",
+        "hybrid",
+        "recorded"
+      ],
+      "title": "Forma",
+      "default": "online"
+    },
+    "capacity": {
+      "type": "number",
+      "title": "F\u00e9r\u0151hely"
+    },
+    "seats_taken": {
+      "type": "number",
+      "title": "Foglalt helyek",
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "available",
+        "almost_full",
+        "full",
+        "closed",
+        "cancelled"
+      ],
+      "title": "St\u00e1tusz",
+      "default": "available"
+    },
+    "price_override": {
+      "type": "number",
+      "title": "\u00c1r fel\u00fcl\u00edr\u00e1s (\u00fcres = tanfolyam \u00e1ra)"
+    },
+    "is_visible": {
+      "type": "boolean",
+      "default": true,
+      "title": "L\u00e1that\u00f3 a publikus napt\u00e1rban"
+    },
+    "checkout_enabled": {
+      "type": "boolean",
+      "default": true,
+      "title": "Checkout enged\u00e9lyezve"
+    },
+    "webinar_registration_only": {
+      "type": "boolean",
+      "default": false,
+      "title": "Csak webin\u00e1r jelentkez\u00e9s (nem fizet\u00e9s)"
+    },
+    "enable_reminders": {
+      "type": "boolean",
+      "default": true,
+      "title": "Automata eml\u00e9keztet\u0151k bekapcsolva"
+    },
+    "notes": {
+      "type": "string",
+      "title": "Megjegyz\u00e9s"
+    }
+  },
+  "required": [
+    "course_id",
+    "course_title",
+    "date",
+    "delivery_mode"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {
+      "$or": [
+        {
+          "data.is_visible": true
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

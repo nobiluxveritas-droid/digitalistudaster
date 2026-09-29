@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: 'Inter', sans-serif;
+
+    /* DTT brand tokens */
+    --dtt-purple: #7C3AED;
+    --dtt-purple-dark: #4C1D95;
+    --dtt-orange: #F97316;
+    --dtt-orange-dark: #C2410C;
+    --dtt-bg: #FAFAFF;
+    --dtt-text: #171226;
+
+    --background: 30 100% 98%;
+    --foreground: 260 30% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 260 30% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 260 30% 10%;
+    --primary: 24 100% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 30 30% 94%;
+    --secondary-foreground: 260 30% 10%;
+    --muted: 30 20% 95%;
+    --muted-foreground: 240 2% 40%;
+    --accent: 271 48% 22%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 30 20% 88%;
+    --input: 30 20% 88%;
+    --ring: 24 100% 55%;
+    --chart-1: 24 100% 55%;
+    --chart-2: 271 48% 22%;
+    --chart-3: 160 60% 45%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 340 75% 55%;
+    --radius: 1rem;
+    --sidebar-background: 30 100% 98%;
+    --sidebar-foreground: 260 30% 10%;
+    --sidebar-primary: 24 100% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 30 30% 94%;
+    --sidebar-accent-foreground: 260 30% 10%;
+    --sidebar-border: 30 20% 88%;
+    --sidebar-ring: 24 100% 55%;
+  }
+
+  .dark {
+    --background: 260 30% 8%;
+    --foreground: 30 20% 95%;
+    --card: 260 25% 12%;
+    --card-foreground: 30 20% 95%;
+    --popover: 260 25% 12%;
+    --popover-foreground: 30 20% 95%;
+    --primary: 24 100% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 260 20% 18%;
+    --secondary-foreground: 30 20% 95%;
+    --muted: 260 20% 18%;
+    --muted-foreground: 30 10% 60%;
+    --accent: 271 48% 35%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 260 20% 20%;
+    --input: 260 20% 20%;
+    --ring: 24 100% 55%;
+    --chart-1: 24 100% 55%;
+    --chart-2: 271 48% 40%;
+    --chart-3: 160 60% 45%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 260 30% 8%;
+    --sidebar-foreground: 30 20% 95%;
+    --sidebar-primary: 24 100% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 260 20% 18%;
+    --sidebar-accent-foreground: 30 20% 95%;
+    --sidebar-border: 260 20% 20%;
+    --sidebar-ring: 24 100% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-inter;
+  }
+}
+
+/* Scroll progress bar */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #FF7A1A, #3B1E54);
+  z-index: 100;
+  transition: width 0.1s linear;
+}
+
+/* Glassmorphism utility */
+.glass-card {
+  background: rgba(35, 20, 53, 0.92);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.28);
+}
+
+/* ===== DTT Design System — Background & Contrast Utilities ===== */
+
+/* --- Dark section backgrounds --- */
+.section-dark {
+  background: linear-gradient(135deg, #13081F 0%, #211036 55%, #321750 100%);
+  position: relative;
+  overflow: hidden;
+}
+.section-dark-alt {
+  background: linear-gradient(135deg, #1C0D2D 0%, #2A1342 55%, #1C0D2D 100%);
+  position: relative;
+  overflow: hidden;
+}
+.section-dark-flat {
+  background: #13081F;
+}
+
+/* --- Light section backgrounds --- */
+.section-light {
+  background: #FAF8FC;
+}
+.section-light-alt {
+  background: #F5F0F8;
+}
+.section-light-warm {
+  background: #FFF8F3;
+}
+
+/* --- Decorative edge glows (position at section edges, never behind text) --- */
+.dtt-glow-orange {
+  position: absolute;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(255, 116, 23, 0.12) 0%, transparent 70%);
+  z-index: 0;
+}
+.dtt-glow-purple {
+  position: absolute;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(124, 58, 237, 0.10) 0%, transparent 70%);
+  z-index: 0;
+}
+
+/* --- Cards on dark sections --- */
+.card-on-dark {
+  background: rgba(35, 20, 53, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(6px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.card-on-dark:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 116, 23, 0.35);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255, 116, 23, 0.15);
+}
+
+/* --- Cards on light sections --- */
+.card-on-light {
+  background: #FFFFFF;
+  border: 1px solid #E8DED3;
+  box-shadow: 0 4px 20px rgba(26, 13, 40, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.card-on-light:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 116, 23, 0.3);
+  box-shadow: 0 12px 32px rgba(26, 13, 40, 0.1);
+}
+
+/* --- Text colors on dark backgrounds --- */
+.text-primary-dark {
+  color: #FFFFFF;
+}
+.text-secondary-dark {
+  color: #E4DDEB;
+}
+.text-muted-dark {
+  color: #CFC4D8;
+}
+.text-accent-orange {
+  color: #FF7417;
+}
+
+/* --- Text colors on light backgrounds --- */
+.text-primary-light {
+  color: #1A0D28;
+}
+.text-secondary-light {
+  color: #453B4D;
+}
+.text-muted-light {
+  color: #62576B;
+}
+
+/* --- Content safe zone wrapper --- */
+.dtt-safe-zone {
+  position: relative;
+  z-index: 1;
+}
+
+/* --- Gradient blobs (subdued, edge-only) --- */
+.gradient-blob-orange {
+  background: radial-gradient(circle, rgba(255, 122, 26, 0.10) 0%, transparent 70%);
+}
+.gradient-blob-purple {
+  background: radial-gradient(circle, rgba(124, 58, 237, 0.08) 0%, transparent 70%);
+}
+
+/* Hide scrollbar for horizontal scroll areas (quick filters) */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Buy button styling - ensure visibility */
+.course-buy-button {
+  background: linear-gradient(135deg, #FF7A1A 0%, #6B35D8 100%) !important;
+  color: #ffffff !important;
+  display: inline-flex !important;
+  opacity: 1 !important;
+  border: none !important;
+  box-shadow: 0 12px 26px rgba(255, 122, 26, 0.32) !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.22);
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+}
+
+.course-buy-button:hover {
+  filter: brightness(1.08) !important;
+  transform: translateY(-1px) scale(1.02) !important;
+}
+
+.course-buy-button:active {
+  transform: scale(0.98) !important;
+}
+
+.course-buy-button:disabled,
+.course-buy-button[disabled] {
+  opacity: 1 !important;
+  filter: none !important;
+  cursor: not-allowed !important;
+}
+
+/* Accessibility: disable all animations and parallax for reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

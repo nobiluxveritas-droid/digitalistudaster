@@ -1,0 +1,159 @@
+{
+  "name": "Event",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "Esem\u00e9ny c\u00edme"
+    },
+    "slug": {
+      "type": "string",
+      "title": "Slug"
+    },
+    "course_id": {
+      "type": "string",
+      "title": "Tanfolyam ID"
+    },
+    "parent_program_id": {
+      "type": "string",
+      "title": "Sz\u00fcl\u0151program ID (project_program vagy project_session eset\u00e9n)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "title": "D\u00e1tum"
+    },
+    "start_time": {
+      "type": "string",
+      "title": "Kezd\u00e9si id\u0151"
+    },
+    "end_time": {
+      "type": "string",
+      "title": "Befejez\u00e9si id\u0151"
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "single_course",
+        "webinar",
+        "project_program",
+        "project_session"
+      ],
+      "title": "Esem\u00e9ny t\u00edpusa"
+    },
+    "format": {
+      "type": "string",
+      "enum": [
+        "online",
+        "personal"
+      ],
+      "title": "K\u00e9pz\u00e9s form\u00e1tuma"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "AI k\u00e9pz\u00e9sek",
+        "Google tanfolyamok",
+        "Canva k\u00e9pz\u00e9sek",
+        "Okostelefon \u00e9s sz\u00e1m\u00edt\u00f3g\u00e9p",
+        "Weboldal Kih\u00edv\u00e1s",
+        "Webshop Kih\u00edv\u00e1s",
+        "V\u00e1llalkoz\u00f3i Digit\u00e1lis Alapok",
+        "Webin\u00e1riumok",
+        "C\u00e9ges k\u00e9pz\u00e9sek"
+      ],
+      "title": "Kateg\u00f3ria"
+    },
+    "intro_price": {
+      "type": "number",
+      "title": "Bevezet\u0151 \u00e1r (Ft)"
+    },
+    "normal_price": {
+      "type": "number",
+      "title": "Norm\u00e1l \u00e1r (Ft)"
+    },
+    "intro_price_until": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Bevezet\u0151 \u00e1r \u00e9rv\u00e9nyes eddig"
+    },
+    "earlybird_discount": {
+      "type": "number",
+      "title": "EarlyBird kedvezm\u00e9ny %"
+    },
+    "earlybird_until": {
+      "type": "string",
+      "format": "date-time",
+      "title": "EarlyBird \u00e9rv\u00e9nyes eddig"
+    },
+    "min_participants": {
+      "type": "number",
+      "title": "Minimum l\u00e9tsz\u00e1m"
+    },
+    "location": {
+      "type": "string",
+      "title": "Helysz\u00edn"
+    },
+    "online_link": {
+      "type": "string",
+      "title": "Online link"
+    },
+    "description": {
+      "type": "string",
+      "title": "Le\u00edr\u00e1s"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false,
+      "title": "Kiemelt esem\u00e9ny"
+    },
+    "is_public": {
+      "type": "boolean",
+      "default": true,
+      "title": "Publikus"
+    },
+    "signup_link": {
+      "type": "string",
+      "title": "Jelentkez\u00e9si link"
+    },
+    "cover_image": {
+      "type": "string",
+      "title": "Bor\u00edt\u00f3k\u00e9p URL"
+    }
+  },
+  "required": [
+    "title",
+    "date",
+    "event_type",
+    "category"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {
+      "$or": [
+        {
+          "data.is_public": true
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
